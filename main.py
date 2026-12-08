@@ -1,4 +1,10 @@
-"""Entry program: writes the secret-diary line to /output/entry.txt."""
+"""Entry program: writes the secret-diary line to /output/entry.txt.
+
+Revision: the line is composed from two named halves so the scene
+(the repeated meeting-chat habit) and the verdict (the learned
+delivery-speed adaptation) stay readable as separate beats; the
+written sentence itself is unchanged.
+"""
 
 from pathlib import Path
 
